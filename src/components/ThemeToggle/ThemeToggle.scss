@@ -1,0 +1,42 @@
+.theme-toggle {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: 80px;
+  height: 42px;
+  padding: 4px;
+  background-color: var(--color-card-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  transition: background-color 0.2s ease;
+  box-shadow: var(--shadow-card);
+
+  &__option {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-text-muted);
+    z-index: 1;
+    transition: color 0.2s ease;
+
+    &[data-active='true'] {
+      color: var(--color-accent-text);
+    }
+  }
+
+  &__thumb {
+    position: absolute;
+    top: 6px;
+    left: 7px;
+    width: 28px;
+    height: 28px;
+    background-color: var(--color-accent);
+    border-radius: 50%;
+    transition: transform 0.2s ease;
+
+    &[data-position='right'] {
+      transform: translateX(35px);
+    }
+  }
+}

@@ -1,0 +1,52 @@
+@use '../../styles/helpers/mixins';
+
+.chart-card {
+  padding: 24px;
+  background-color: var(--color-card-bg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+
+  &__title {
+    margin: 0 0 12px;
+    @include mixins.fluid-text(15px, 17px);
+    font-weight: 700;
+  }
+
+  &__legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    li {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      @include mixins.fluid-text(11px, 13px);
+      color: var(--color-text-secondary);
+    }
+  }
+
+  &__legend-swatch {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 3px;
+  }
+
+  .recharts-pie {
+    filter: var(--shadow-drop);
+  }
+
+  &__empty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 240px;
+    color: var(--color-text-secondary);
+    @include mixins.fluid-text(12px, 14px);
+  }
+}

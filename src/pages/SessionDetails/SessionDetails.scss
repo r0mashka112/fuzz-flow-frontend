@@ -1,0 +1,128 @@
+@use '../../styles/helpers/media';
+@use '../../styles/helpers/mixins';
+
+.session-details-state {
+  padding: 48px;
+  text-align: center;
+  color: var(--color-text-secondary);
+}
+
+.session-details {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-top: 8px;
+
+  &__summary {
+    padding: 28px;
+    background-color: var(--color-card-bg);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-card);
+  }
+
+  &__summary-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+
+    h2 {
+      margin: 0;
+      @include mixins.fluid-text(18px, 22px);
+      font-weight: 700;
+    }
+  }
+
+  &__commit {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: auto;
+    padding: 8px 16px;
+    background-color: var(--color-card-bg-raised);
+    border-radius: var(--radius-pill);
+    font-size: 13px;
+    font-weight: 600;
+    font-family: ui-monospace, 'SFMono-Regular', monospace;
+    color: var(--color-text-secondary);
+    box-shadow: var(--shadow-card);
+  }
+
+  &__commit-meta {
+    font-family: var(--font-family-base);
+    font-weight: 500;
+    color: var(--color-text-muted);
+  }
+
+  &__metrics {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 16px;
+
+    @include media.tablet {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    @include media.mobile {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    > div {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding: 14px 16px;
+      background-color: var(--color-card-bg-raised);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-card);
+
+      span {
+        @include mixins.fluid-text(10px, 12px);
+        color: var(--color-text-secondary);
+      }
+
+      strong {
+        @include mixins.fluid-text(15px, 17px);
+        font-weight: 700;
+      }
+    }
+  }
+
+  &__charts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+
+    @include media.tablet {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__panel {
+    padding: 24px;
+    background-color: var(--color-card-bg);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-card);
+
+    h3 {
+      margin: 0 0 16px;
+      @include mixins.fluid-text(15px, 17px);
+      font-weight: 700;
+    }
+  }
+
+  &__worker-status {
+    text-transform: capitalize;
+    color: var(--color-text-secondary);
+  }
+
+  &__path {
+    max-width: 320px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-family: ui-monospace, 'SFMono-Regular', monospace;
+    font-size: 13px;
+    color: var(--color-text-secondary);
+  }
+}

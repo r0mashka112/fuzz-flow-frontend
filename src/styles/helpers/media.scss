@@ -1,0 +1,52 @@
+$breakpoint-laptop: 1280.98px;
+$breakpoint-tablet: 1023.98px;
+$breakpoint-mobile: 767.98px;
+$breakpoint-mobile-s: 480.98px;
+
+@mixin laptop-above {
+  @media (width > $breakpoint-laptop) {
+    @content;
+  }
+}
+
+@mixin laptop {
+  @media (width <= $breakpoint-laptop) {
+    @content;
+  }
+}
+
+@mixin tablet-above {
+  @media (width > $breakpoint-tablet) {
+    @content;
+  }
+}
+
+@mixin tablet {
+  @media (width <= $breakpoint-tablet) {
+    @content;
+  }
+}
+
+@mixin mobile-above {
+  @media (width > $breakpoint-mobile) {
+    @content;
+  }
+}
+
+@mixin mobile {
+  @media (width <= $breakpoint-mobile) {
+    @content;
+  }
+}
+
+@mixin mobile-s-above {
+  @media (width > $breakpoint-mobile-s) {
+    @content;
+  }
+}
+
+@mixin mobile-s {
+  @media (width <= $breakpoint-mobile-s) {
+    @content;
+  }
+}

@@ -1,0 +1,23 @@
+@use './functions.scss' as *;
+
+@mixin card {
+  background-color: var(--color-card-bg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+@mixin pill {
+  display: inline-flex;
+  align-items: center;
+  border-radius: var(--radius-pill);
+}
+
+@mixin text-truncate {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+@mixin fluid-text($min, $max) {
+  font-size: fluid($min, $max);
+}

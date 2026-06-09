@@ -1,0 +1,57 @@
+.crashes-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  &__filters {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  &__chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 16px;
+    background-color: var(--color-accent);
+    color: var(--color-accent-text);
+    box-shadow: var(--shadow-card);
+    border: none;
+    border-radius: var(--radius-pill);
+    font-size: 13px;
+    font-weight: 600;
+
+    span {
+      font-size: 16px;
+      line-height: 1;
+    }
+  }
+
+  &__card {
+    background-color: var(--color-card-bg);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-card);
+    padding: 8px 12px;
+  }
+
+  &__mono {
+    max-width: 240px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-family: ui-monospace, 'SFMono-Regular', monospace;
+    font-size: 12.5px;
+    color: var(--color-text-secondary);
+  }
+
+  &__load-more {
+    align-self: center;
+    padding: 12px 28px;
+    background-color: var(--color-card-bg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-pill);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--color-text-primary);
+  }
+}
