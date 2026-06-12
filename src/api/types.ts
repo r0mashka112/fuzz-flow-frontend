@@ -7,6 +7,9 @@ export type CrashType =
   | 'timeout'
   | 'heap_overflow'
   | 'stack_overflow'
+  | 'use_after_free'
+  | 'integer_overflow'
+  | 'null_deref'
   | 'unknown';
 
 export interface Project {

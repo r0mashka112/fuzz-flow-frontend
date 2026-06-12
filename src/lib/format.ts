@@ -57,5 +57,8 @@ export const CRASH_TYPE_LABELS: Record<CrashType, string> = {
   timeout: 'Timeout',
   heap_overflow: 'Heap overflow',
   stack_overflow: 'Stack overflow',
+  use_after_free: 'Use after free',
+  integer_overflow: 'Integer overflow',
+  null_deref: 'Null deref',
   unknown: 'Unknown',
 };

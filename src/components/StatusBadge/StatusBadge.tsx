@@ -18,6 +18,9 @@ const CRASH_TYPE_TONE: Record<CrashType, Tone> = {
   timeout: 'warning',
   heap_overflow: 'error',
   stack_overflow: 'error',
+  use_after_free: 'error',
+  integer_overflow: 'warning',
+  null_deref: 'error',
   unknown: 'neutral',
 };
 
